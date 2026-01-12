@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=./my-schema.json
+root:
+  content: text
